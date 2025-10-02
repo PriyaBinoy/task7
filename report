@@ -1,0 +1,32 @@
+Task 7 – Identify & Remove Suspicious Browser Extensions
+Date: 02-10-2025
+Browser: Chrome Version <your Chrome version>
+OS: Windows 10/11
+
+
+Extensions Found:
+1. Google Docs Offline
+   - Status: Safe
+   - Action: Kept
+
+2. McAfee WebAdvisor
+   - Status: Unnecessary / sometimes considered suspicious
+   - Action: Removed
+
+
+Actions Taken:
+- Opened chrome://extensions/
+- Reviewed installed extensions
+- Removed McAfee WebAdvisor
+- Took before and after screenshots as proof
+
+
+Evidence:
+- before_extensions.png
+- after_extensions.png
+
+
+Conclusion:
+After review, I found one unnecessary extension (McAfee WebAdvisor) and removed it.  
+Now the browser only contains safe extensions (Google Docs Offline).  
+System is more secure and free from unnecessary add-ons.
